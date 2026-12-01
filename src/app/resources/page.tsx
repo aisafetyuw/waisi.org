@@ -78,6 +78,38 @@ function BlogsSection({ blogs }: { blogs: Array<{ title: string; description: st
   );
 }
 
+// Self-hosted copy of the video from Aric Floyd's X post (files live in
+// public/videos). The credit line links back to the original post.
+const FEATURED_POST_URL = "https://x.com/AricFloyd/status/2127494472963629483";
+
+function FeaturedVideo() {
+  return (
+    <div className="flex flex-col gap-2">
+      <video
+        controls
+        playsInline
+        preload="metadata"
+        poster="/videos/self-improving-ais-poster.jpg"
+        aria-label="How close we are to self-improving AIs, explained in 5 minutes by Aric Floyd"
+        className="w-full aspect-video rounded-card border border-subtle bg-black"
+      >
+        <source src="/videos/self-improving-ais.mp4" type="video/mp4" />
+      </video>
+      <p className="text-sm text-primary">
+        Video by{" "}
+        <a
+          href={FEATURED_POST_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-link hover:underline no-underline"
+        >
+          Aric Floyd on X
+        </a>
+      </p>
+    </div>
+  );
+}
+
 export default function Resources() {
   const featured = [
     {
@@ -165,15 +197,7 @@ export default function Resources() {
       <div className="px-4 sm:px-8 md:px-16 pt-8 pb-16">
         <div className="flex flex-col gap-12 max-w-3xl mx-auto">
           {/* Featured video */}
-          <div className="relative w-full aspect-video">
-            <iframe
-              src="https://www.youtube-nocookie.com/embed/5KVDDfAkRgc"
-              title="We Are Not Ready for Superintelligence"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              allowFullScreen
-              className="absolute inset-0 w-full h-full rounded-card border border-subtle"
-            />
-          </div>
+          <FeaturedVideo />
 
           {/* Featured links */}
           <div className="flex flex-col gap-4">
