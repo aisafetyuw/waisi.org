@@ -5,6 +5,13 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState, useEffect, useRef } from "react";
 import { MobileNavProps } from "@/types";
+import { FEATURED_VIDEO_POSTER } from "@/constants";
+
+// Fetch the Resources video thumbnail as soon as someone reaches for the link,
+// so it is already cached when the page renders.
+function warmResources() {
+  new window.Image().src = FEATURED_VIDEO_POSTER;
+}
 
 function MobileNav({ open, setOpen, pathname }: MobileNavProps) {
   return (
@@ -43,6 +50,9 @@ function MobileNav({ open, setOpen, pathname }: MobileNavProps) {
         </Link>
         <Link
           href="/resources"
+          onMouseEnter={warmResources}
+          onFocus={warmResources}
+          onTouchStart={warmResources}
           className={`text-2xl font-semibold my-4 transition-colors ${pathname == "/resources" ? "text-brand" : "text-primary hover:text-brand active:text-link-hover"}`}
         >
           Resources
@@ -178,6 +188,9 @@ function Navigation({ pathname }: { pathname: string }) {
           </Link>
           <Link
             href="/resources"
+          onMouseEnter={warmResources}
+          onFocus={warmResources}
+          onTouchStart={warmResources}
             className={`p-2 transition-colors ${pathname == "/resources" ? "text-brand" : isTransparent ? "text-cream hover:text-link-on-dark active:text-link-on-dark" : "text-primary hover:text-brand active:text-link-hover"}`}
           >
             Resources

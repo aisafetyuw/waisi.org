@@ -67,3 +67,7 @@ export const PROJECTS_RFP = {
     "https://docs.google.com/document/d/1O0z5kGK6K-NOElRKu__zcgfW0CsP7vCcIYsZSAHTpSc/edit?tab=t.8ni5omp9szkh",
   formUrl: "https://airtable.com/appLKxqFeGT6WLmkN/pagtqRwex5BrO6ozg/form",
 };
+
+// Thumbnail for the featured video on /resources. The nav warms it on hover so
+// the player has its image by the time the page opens.
+export const FEATURED_VIDEO_POSTER = "/videos/self-improving-ais-poster.webp";

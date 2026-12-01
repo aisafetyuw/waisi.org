@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import { FEATURED_VIDEO_POSTER } from "@/constants";
 
 function BlogsSection({ blogs }: { blogs: Array<{ title: string; description: string; url: string }> }) {
   const [showTopShadow, setShowTopShadow] = React.useState(false);
@@ -82,6 +83,11 @@ function BlogsSection({ blogs }: { blogs: Array<{ title: string; description: st
 // public/videos). The credit line links back to the original post.
 const FEATURED_POST_URL = "https://x.com/AricFloyd/status/2127494472963629483";
 
+// Tiny blurred version of the thumbnail, inlined so the player is never an
+// empty box while the real thumbnail loads.
+const FEATURED_VIDEO_PLACEHOLDER =
+  "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAwCdASoYAA4APu1iqk4ppaQiMAgBMB2JQBOmUABwa5mx86Q2YZYgAP50entvc6jGuK2UT9vHdE8ZYVCj9ibc6tqdZj+70kPUwhRl2HLQAA==";
+
 function FeaturedVideo() {
   return (
     <div className="flex flex-col gap-2">
@@ -89,9 +95,10 @@ function FeaturedVideo() {
         controls
         playsInline
         preload="metadata"
-        poster="/videos/self-improving-ais-poster.jpg"
+        poster={FEATURED_VIDEO_POSTER}
         aria-label="How close we are to self-improving AIs, explained in 5 minutes by Aric Floyd"
-        className="w-full aspect-video rounded-card border border-subtle bg-black"
+        className="w-full aspect-video rounded-card border border-subtle bg-black bg-cover bg-center"
+        style={{ backgroundImage: `url(${FEATURED_VIDEO_PLACEHOLDER})` }}
       >
         <source src="/videos/self-improving-ais.mp4" type="video/mp4" />
       </video>
