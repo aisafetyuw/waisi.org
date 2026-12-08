@@ -24,7 +24,7 @@ export const NOTABLE_ALUMNI: AlumnusData[] = [
   },
   {
     name: "Ben Hayum",
-    role: "Research Assistant @ CNAS",
+    role: "AI Policy Researcher @ CNAS",
     previously: "Research Fellow @ MATS, Director @ WAISI",
     photo: "ben_hayum",
   },
@@ -59,6 +59,23 @@ export const NOTABLE_ALUMNI: AlumnusData[] = [
 // UW–Madison alumni outside WAISI who work in AI / AI safety. Same card format
 // and /public/alumni headshots as NOTABLE_ALUMNI.
 export const OTHER_UW_ALUMNI: AlumnusData[] = [
+  {
+    name: "Patricia Paskov",
+    role: "Director of Standards @ AVERI",
+    previously:
+      "Technology and Security Policy Fellow @ RAND, Data Scientist @ Condé Nast, Agricultural & Applied Economics @ UW–Madison",
+    photo: "patricia_paskov",
+    linkedin: "https://www.linkedin.com/in/patricia-paskov/",
+    website: "https://www.prpaskov.com",
+  },
+  {
+    name: "Matt Fredrikson",
+    role: "CEO & Co-founder @ Gray Swan AI, Associate Professor @ Carnegie Mellon University",
+    previously: "PhD @ UW–Madison",
+    photo: "matt_fredrikson",
+    linkedin: "https://www.linkedin.com/in/matt-fredrikson-7596349/",
+    website: "https://www.mattfredrikson.com",
+  },
   {
     name: "Blaine Hoak",
     role: "Assistant Professor of Computer Science @ UT Dallas",
@@ -109,28 +126,11 @@ export const OTHER_UW_ALUMNI: AlumnusData[] = [
     website: "https://ece.illinois.edu/about/faculty/varunc",
   },
   {
-    name: "Matt Fredrikson",
-    role: "CEO & Co-founder @ Gray Swan AI, Associate Professor @ Carnegie Mellon University",
-    previously: "PhD @ UW–Madison",
-    photo: "matt_fredrikson",
-    linkedin: "https://www.linkedin.com/in/matt-fredrikson-7596349/",
-    website: "https://www.mattfredrikson.com",
-  },
-  {
     name: "Yiyou Sun",
     role: "Postdoctoral Researcher @ UC Berkeley",
     previously: "Researcher @ NEC Laboratories America, PhD @ UW–Madison",
     photo: "yiyou_sun",
     linkedin: "https://www.linkedin.com/in/yiyou-sun-2698b0102",
     website: "https://sunyiyou.github.io/",
-  },
-  {
-    name: "Patricia Paskov",
-    role: "Director of Standards @ AVERI",
-    previously:
-      "Technology and Security Policy Fellow @ RAND, Data Scientist @ Condé Nast, Agricultural & Applied Economics @ UW–Madison",
-    photo: "patricia_paskov",
-    linkedin: "https://www.linkedin.com/in/patricia-paskov/",
-    website: "https://www.prpaskov.com",
   },
 ];
