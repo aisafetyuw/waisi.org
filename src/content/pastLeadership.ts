@@ -80,12 +80,6 @@ export const PAST_LEADERSHIP: PastLeader[] = [
     "role": "Lead Baumohl Officer"
   },
   {
-    "name": "Zach Lichtman",
-    "image": "/leaders/zach_lichtman.webp",
-    "years": "2026",
-    "role": "Technical Team"
-  },
-  {
     "name": "Jackson Kunde",
     "image": "/leaders/jackson_kunde.webp",
     "years": "2024–2025",

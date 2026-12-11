@@ -19,7 +19,7 @@ export const revalidate = 3600;
 export default async function Team() {
   const roster = await getMembers();
   const normalize = (value?: string) => (value ?? "").trim().toLowerCase().replace(/\s+/g, " ");
-  // Zach has moved to past leadership; the live sheet still lists him.
+  // Zach is no longer listed on the site; hide him until his sheet row is removed.
   const members = roster?.filter((person) => normalize(person.name) !== "zach lichtman") ?? null;
   const existingNames = new Set(
     [...(members ?? []), ...NOTABLE_ALUMNI].map((person) => normalize(person.name)),
